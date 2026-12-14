@@ -429,22 +429,33 @@
       box-shadow: 0 8px 18px rgba(0, 0, 0, 0.28);
     }
 
-    /* Título grande inferior izquierdo */
+    /* Título grande inferior izquierdo (original Fredoka, x minúscula y hoja de arce blanca) */
     .hero-title {
       position: absolute;
-      bottom: 72px;
-      left: 52px;
-      z-index: 5;
+      bottom: 44px;
+      left: 122px;
+      z-index: 6;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
       font-family: 'Fredoka', sans-serif;
-      font-size: 56px;
+      font-size: 62px;
       font-weight: 700;
       line-height: 0.96;
-      text-transform: uppercase;
+      text-transform: none;
       color: var(--acento-blanco);
       letter-spacing: 1px;
       -webkit-text-stroke: 6px #1e2026;
       paint-order: stroke fill;
       filter: drop-shadow(0 0 1.5px rgba(235, 230, 223, 0.75)) drop-shadow(0 6px 12px rgba(0, 0, 0, 0.5));
+    }
+
+    .maple-leaf-white {
+      width: 48px;
+      height: 48px;
+      flex-shrink: 0;
+      transform: translateY(2px);
+      overflow: visible;
     }
 
     /* =========================================
@@ -1121,11 +1132,19 @@
       </div>
 
       <!-- Píldora de créditos -->
-      <div class="credits-pill">306281691</div>
+      <div class="credits-pill">ID:306281691</div>
 
-      <!-- Título grande inferior izquierdo -->
+      <!-- Título grande inferior izquierdo: original Fredoka + x minúscula + hoja blanca -->
       <div class="hero-title">
-       xSivi<br>❀
+        <span>xSivi</span>
+        <svg class="maple-leaf-white" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M32 3 L37.2 17.5 L45.5 14 L42.2 25.5 L57 22.8 L51.5 32.5 L60 37.5 L44.5 42.5 L47.2 49 L33.8 46.8 L33.8 61 L30.2 61 L30.2 46.8 L16.8 49 L19.5 42.5 L4 37.5 L12.5 32.5 L7 22.8 L21.8 25.5 L18.5 14 L26.8 17.5 Z"
+                fill="#EBE6DF"
+                stroke="#1e2026"
+                stroke-width="5.2"
+                stroke-linejoin="round"
+                paint-order="stroke fill"/>
+        </svg>
       </div>
 
       <!-- Ventana flotante dedicatorias -->
@@ -1327,8 +1346,7 @@
         avatar: "https://u.cubeupload.com/xGabriela17/d1.jpeg",
         text: "Gracias por tu amistad incondicional, a pesar del tiempo y las situaciones de la vida. Mi deseo es que siempre seas feliz, te quiero mucho Bffa.",
         author: "- Gab"
-      },
-    
+      }
     ];
 
     function openAbout() {
